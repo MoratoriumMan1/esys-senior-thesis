@@ -1,0 +1,216 @@
+%% 工学システム学類 20xx年度のスタイルファイルです。
+
+%%
+%%  platex2e用 (TeX Live 2019 で使えます)
+%%  (Overleaf / compiler = pdflatex でも使えます)
+%%
+% このファイルは、筑波大学工学システム学類の卒業研究論文本体の
+% 例を作成するために作ったものです。このファイルを書き換えて、
+% この例と同じような書式の卒業論文本体をLaTeXを使って作成する
+% ことができます。
+% document class はどれか一つを選んで%を外してください
+
+%% document class 
+%---
+% platexを使う場合
+%\documentclass[twoside,twocolumn,a4j,dvipdfmx]{jarticle}
+%---
+% uplatexを使う場合
+%\documentclass[twoside,twocolumn,a4j,dvipdfmx]{ujarticle}
+%---
+% lualatexを使う場合
+\documentclass[twoside,twocolumn,a4j]{ltjarticle}
+%---
+% pdflatexを使う場合
+%\documentclass[pdflatex,ja=standard,twoside,twocolumn,a4j]{bxjsarticle}
+
+%% packages
+% 工学システム学類
+\usepackage{esys-thesis}
+% 図のファイルを貼り付けるためのパッケージ。
+\usepackage{graphicx}
+% 用紙マージン
+\usepackage{geometry}
+\geometry{top=35truemm,bottom=30truemm,left=35truemm,right=20truemm}
+%
+\usepackage{latexsym}
+\usepackage{amsmath}
+
+%%%%%% ここから論文内容 %%%%%%
+%
+% 次の行には、000000の代わりに自分の学籍番号を、KOUSHISUの
+% 代わりに大文字のローマ字で自分の名字を例にならって書いて
+% 下さい。
+%
+\pagestyle{myheadings}
+\esysid{202312806 SHINOZAKI}
+
+%
+% 題目を書いて下さい
+%
+\title{{\Large 卒業論文題名} \\ {\large thesis's title in English}}
+%
+% 著者名、著者名のローマ字表記、指導教員名を例にならって書い
+% て下さい
+%
+\author{{\Large 篠崎 智博 } \\ Shinozaki Tomohiro \\ (指導教員  善甫 啓一)}
+
+%
+% 卒業論文の概要を書いて下さい
+% 本体が日本語なら概要は英語
+% If the mainbody is in English, abstract should be in Japanese
+%
+\eabstract{%
+Here you must write the abstract of your thesis. If you write the text in Japanese, you must write the abstract in English. If the text is written in English, the abstract must be written in Japanese. Abstract is not Introduction. In abstract, please briefly write what is studied, done, and concluded. It is not necessary to write why your study started, or how your study is important. A typical length of the abstract is about 150 -- 300 words, but not limited.
+}
+
+\begin{document}
+
+\maketitle
+\thispagestyle{headings}
+
+%% 以下テンプレート
+\section{まえがき}
+%%
+
+卒業論文本体はまとめて製本し学類で保存することになっております。人によってあまり書き方が異なると全体としてまとまりのつかない感じになります。そこで、体裁を大体そろえるため、この書き方を例として用意しています。概ねこの例と同じような形式になるように本体を書いて下さい。
+
+この例では、最初の節の題を「まえがき」としています。これは電子情報通信学会の例にならったものです。「まえがき」以外には「はじめに」とか「序論」とか書くこともあるようです。
+
+「まえがき」では、自分の研究の目的、社会的な意義を説明します。次に、同じ目的の研究には自分の研究方法以外には過去にどのような研究がなされてきたか、を紹介します。また現在他に類似の研究があればそれが誰によってどのように研究されているか、というようなことも紹介します。そして、自分の研究はそれらの研究と比較してどういう点が良いのかを書きます。
+
+ただし、研究の内容や分野によっては書き方が異なる場合もありますので、詳しいことは指導教員に聞いて下さい。
+
+
+%%
+\section{本体の形式}
+%%
+
+工学システム学類の卒業論文は、本体および参考資料からなります。本体とは卒業研究をまとめたもので、卒業研究の題目、著者、概要、意義、背景、内容、結論等をもれなく無駄なく記載します。本体の形式は学会誌等の論文に準拠した形式とし、日本語または英語で、A4ダブルカラム両面プリントとし、長さは標準8ページ（4枚）最長20ページ（10枚）とします。本体の分量を制限しているのは、学類生全員の分を年度毎にまとめて製本し工学システム学類に保存するためです。
+
+なお、本体に書ききれない研究の詳細や記録すべきデータ・図面等は必要に応じて参考資料として別にまとめてください。参考資料はA4ダブルカラム両面プリントとし、表紙に題目、氏名、学籍番号、指導教員名を記入します。また、参考資料の最初には本体の写しをつけます。参考資料のその他の形式、および内容は自由です。
+
+本体、参考資料ともに、Manabaから電子媒体での提出になりますので、学類からの指示に従い、〆切を守って提出してください。
+
+本体の形式を順に説明します。
+
+\begin{enumerate}\renewcommand{\labelenumi}{(\arabic{enumi})}
+
+\item
+\textbf{ページ番号:}
+各自で奇数ページの右上と偶数ページの左上に、学籍番号と大文字のローマ字の自分の名字とページ番号を例にならって付けておいて下さい。この例の20xxxxxxxの代わりに自分の学籍番号を、TSUKUBAの代わりに大文字のローマ字で自分の名字を例にならって書いて下さい。ページ番号は自動的に付きます。
+
+\item
+\textbf{題目:}
+題目は最初に大きく書いて下さい。2行目に英語タイトルを書いて下さい。
+
+When you write the thesis in English, the second line should be the Japanese translation of the original English title.
+
+\item
+\textbf{著者名:}
+著者名は題目より小さく本文と同じか大きい字で書いて下さい。著者名のローマ字表記も例にならって書いて下さい。
+
+When you write the thesis in English, write your original name on the second line if you can. For example, if you are Japanese, your name in Japanese is on the second line. 
+
+\item
+\textbf{指導教員名:}
+例にならって、指導教員名を「(指導教員 指導教員名)」のように括弧をつけて書いて下さい。
+
+When you write the thesis in English, write your advisor’s name in the form of “(Advisor Advisor-Name)”.
+
+
+\item
+\textbf{概要(Abstract):}
+卒業論文の概要を、本文が日本語の時は英語で書いてください。
+
+When you write the thesis in English, Abstract should be written in Japanese. 
+
+なお、概要は論文全体の要約ですから、何を研究したのか、何が分ったのか、どのような結論が得られたのかを書いてください。どうしてこの研究が必要なのか、など長々と書く必要はありません。
+
+\item
+\textbf{本文:}
+「まえがき」の節といくつかの節と「あとがき」の節が続き、最後に「参考文献」が入ります。謝辞は「あとがき」の中に入れたり、独立した節にしたりすることもあるようです。これらは、ダブルカラム形式で書いて下さい。大きな表や図はページを横切って入れてもかまいません。
+
+\item
+\textbf{図表:}
+図と表にはそれぞれ通し番号と説明をつけてください。図の番号と説明はその図の下に、表の番号と説明はその表の上に書くことが多いようです。
+\tablename\ref{table:fundamental_data_type_single}と
+\figurename\ref{figure:smile}はその例です。
+表や図は、印刷したときに不鮮明にならないように注意してください。
+表は改ページを間に挟まないように注意して下さい。
+
+\end{enumerate}
+
+\begin{table}[hbtp]
+\begin{center}
+\caption{工学システム学類学生数}
+\label{table:fundamental_data_type_single}
+{\small
+\begin{tabular}{| c | r | r | r | r |}
+\hline
+年 度 & 1年次 & 2年次 & 3年次 & 4年次 \\
+\hline
+平成28年度 & 156 & 132 & 149 & 144 \\
+平成29年度 & 161 & 132 & 145 & 145 \\
+平成30年度 & 163 & 134 & 142 & 140 \\
+令和元年度 & 154 & 143 & 140 & 134 \\
+\hline 
+\end{tabular}
+}
+\end{center}
+\end{table}
+
+\begin{figure}[hbtp]
+\vspace{-2mm}
+\begin{center}
+  \includegraphics[scale=0.7]{samplepic.pdf}
+\end{center}
+\caption{図の例}
+\label{figure:smile}
+\vspace{-0mm}
+\end{figure}
+
+
+%%
+\vspace{-5mm}
+\section{ \LaTeX による本体の書き方}
+%%
+
+\LaTeX はあくまでも選択肢の一つです。その他のソフトウェアを使ってもかまいません。
+
+\LaTeX を使ってみようという方のために、この例のソースファイルとスタイルファイルを、manabaの指定されたコースにおいておきます。
+これらのファイルは厳密なフォーマットを決めるものではありません。必要があれば適宜改良して構いません。
+
+作成したファイルを整形する時には、この \texttt{main.tex}ファイルと同じディレクトリに置かれた \texttt{esys-thesis.sty} が必要です。
+%整形は、コマンドラインで、
+%%
+%\begin{quote}
+%\vspace{-1mm}
+%  \verb+platex sample.tex +   
+%\end{quote}
+%%
+%を実行するだけです。その結果を見るには、
+%%
+%\begin{quote}
+%\vspace{-1mm}
+%  \verb+xdvi sample.dvi +
+%\end{quote}
+%%
+%を、また、L504の端末室では、xdviから印刷してください。ただし、2009年11月現在、Windowsで上記コマンドはインストールされていません。個々の研究室でのコンパイル、プリントアウトの方法は先生方や先輩に聞いて下さい。
+
+図表や参考文献の番号などは、\LaTeX の機能を使うと参照間違いを無くすことができるでしょう。
+例としてLaTeXの参考書\cite{Overleaf}\cite{Bibunsho}を参考文献として挙げると本例のようになります。
+
+論文の最後で二段組の高さを揃える必要はありません。
+
+本例では LuaLaTeX に合わせた documentclass を選択して、Overleaf でLuaLaTeX をコンパイラ に指定して作成しています。
+
+
+\begin{thebibliography}{99}
+\bibitem{Overleaf}
+坂東 慶太, 「インストールいらずのLATEX入門——Overleafで手軽に文書作成」, 東京図書, 2019.
+\bibitem{Bibunsho}奥村 晴彦, 黒木 裕介, 「［改訂第7版］LaTeX2e 美文書作成入門」, 技術評論社, 2017.
+\end{thebibliography}
+
+
+\end{document}
